@@ -1,0 +1,60 @@
+
+{
+  "name": "ORIOR Multi Excel Export One Click TEST",
+  "description": "Multi-Sheet Excel Export with one-click data request",
+  "version": "0.2.3",
+  "id": "com.orior.sac.multi.excel.export.oneclick.test",
+  "newInstancePrefix": "MultiExcelExportTest",
+  "vendor": "ORIOR",
+  "eula": "",
+  "license": "",
+  "webcomponents": [
+    {
+      "kind": "main",
+      "tag": "orior-multi-excel-export-v023",
+      "url": "https://orirosac.github.io/sac-excel-export-widget-v023-test/src/main.js",
+      "integrity": "sha256-MmXU+OmKdAvg6xqTuN8DcQAsutEvbJg22D5URyiR9zg="
+    }
+  ],
+  "properties": {
+    "payload": {
+      "type": "string",
+      "default": ""
+    },
+    "fileName": {
+      "type": "string",
+      "default": "sac-multi-export.xlsx"
+    }
+  },
+  "methods": {
+    "setPayload": {
+      "description": "Set multi-sheet export data",
+      "parameters": [
+        {
+          "name": "payload",
+          "type": "string"
+        }
+      ]
+    },
+    "setFileName": {
+      "description": "Set Excel file name",
+      "parameters": [
+        {
+          "name": "fileName",
+          "type": "string"
+        }
+      ]
+    },
+    "exportExcel": {
+      "description": "Export multiple worksheets to Excel"
+    }
+  },
+  "events": {
+    "onExportRequested": {
+      "description": "Request current data from SAP Analytics Cloud"
+    },
+    "onExportError": {
+      "description": "Raised when export fails"
+    }
+  }
+}
